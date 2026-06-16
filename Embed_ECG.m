@@ -1,6 +1,7 @@
 clc
 clear
 close all
+%Siddharth
 L = 15;
 k = 3;
 load('100m.mat')
